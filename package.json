@@ -1,0 +1,14 @@
+{
+  "name": "yt-algo-fixer",
+  "type": "module",
+  "scripts": {
+    "start": "bun run watch.ts",
+    "login": "bun run login.ts"
+  },
+  "dependencies": {
+    "puppeteer": "^24.34.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0"
+  }
+}
